@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Cine Galaxy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="login-page">
+
+    <div class="login-container">
+      
+
+      <div class="login-box">
+        
+
+      <div class="logo">
+
+         <img src="logo.png" alt="Cine Galaxy">
+
+      </div>
+
+        <h2>Bem-vindo ao Cine Galaxy</h2>
+
+        <p class="login-text">
+          Entre na sua conta
+        </p>
+
+        <div class="input-box">
+          <input type="email" placeholder="Seu e-mail">
+        </div>
+
+        <div class="input-box">
+          <input type="password" placeholder="Sua senha">
+        </div>
+
+        <div class="login-options">
+
+          <label>
+            <input type="checkbox">
+            Lembrar-me
+          </label>
+
+          <a href="#">Esqueceu sua senha?</a>
+
+        </div>
+
+        <a href="home.html">
+          <button class="login-btn">
+            Entrar
+          </button>
+        </a>
+       
+
+        <div class="social-icons">
+
+          <div class="social facebook">f</div>
+          <div class="social google">G</div>
+          <div class="social instagram">◎</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- TOP 10 --> <div class="top10-container">
+       <div class="top-header"> 
+        <h3>TOP 10 DO MOMENTO</h3>
+        <div class="arrows">
+  <button id="prevTop">❮</button>
+  <button id="nextTop">❯</button>
+</div>
+        </div> 
+        <div class="top10-row"> 
+          <div class="top-card">
+    <span class="rank">1</span> 
+   <img src="https://image.tmdb.org/t/p/w300/q719jXXEzOoYaps6babgKnONONX.jpg">
+     </a> 
+     </div> 
+     <div class="top-card">
+     <span class="rank">2</span> 
+    <img src="https://image.tmdb.org/t/p/w300/4nssBcQUBadCTBjrAkX46mVEKts.jpg"> 
+   </div>    <div class="top-card">
+   <span class="rank">3</span>
+     <img src="https://image.tmdb.org/t/p/w300/zVMyvNowgbsBAL6O6esWfRpAcOb.jpg">
+    </div> 
+    <div class="top-card">
+     <span class="rank">4</span> 
+     <img src="https://image.tmdb.org/t/p/w300/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg"> 
+   </div> <div class="top-card">
+     <span class="rank">5</span> 
+       <img src="https://i.pinimg.com/1200x/4f/d2/88/4fd288461543658ca4b96b599bce4e85.jpg"> 
+      </div> <div class="top-card">
+          <span class="rank">6</span> 
+             <img src="https://i.pinimg.com/1200x/e1/c9/7e/e1c97e02b0c5819c43503b41bb825f2c.jpg">
+             </div> <div class="top-card"> 
+           <span class="rank">7</span> 
+               <img src="https://i.pinimg.com/736x/2d/72/c1/2d72c1f9a533b9d5c28dd222b03dc7da.jpg"> 
+       </div> <div class="top-card"> 
+         <span class="rank">8</span>
+          <img src="https://i.pinimg.com/736x/8c/06/26/8c0626ed91708721f196015e96fec789.jpg">
+       </div> <div class="top-card"> 
+      <span class="rank">9</span>
+            <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"> 
+  </div>
+     <div class="top-card"> 
+      <span class="rank">10</span> 
+      <img src="https://i.pinimg.com/1200x/8b/2d/9c/8b2d9c320a1131437dd0e210934b2b18.jpg"> 
+    </div> 
+    </div> 
+      </div> 
+     </section>
+</section>
+
+<script>
+
+  const topRow = document.querySelector(".top10-row");
+
+  const prevBtn = document.getElementById("prevTop");
+  const nextBtn = document.getElementById("nextTop");
+
+  nextBtn.addEventListener("click", () => {
+    topRow.scrollBy({
+      left: 300,
+      behavior: "smooth"
+    });
+  });
+
+  prevBtn.addEventListener("click", () => {
+    topRow.scrollBy({
+      left: -300,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+<script>
+  // seu JavaScript
+</script>
+
+<footer class="footer">
+
+    <div class="footer-container">
+   
+
+     <div class="footer-brand">
+
+    <img src="logo.png" alt="Cine Galaxy" class="footer-logo">
+
+    <p>
+        Explore o universo dos filmes, séries e animações.
+        Sua plataforma de entretenimento favorita.
+    </p>
+
+</div>
+        <div class="footer-column">
+    <h3>Categorias</h3>
+    <a href="#">Ação</a>
+    <a href="#">Comédia</a>
+    <a href="#">Drama</a>
+    <a href="#">Ficção Científica</a>
+    <a href="#">Animação</a>
+</div>
+
+<div class="footer-column">
+    <h3>Conta</h3>
+    <a href="#">Meu Perfil</a>
+    <a href="#">Favoritos</a>
+    <a href="#">Histórico</a>
+    <a href="#">Configurações</a>
+</div>
+
+        <div class="footer-column">
+            <h3>Navegação</h3>
+            <a href="#">Início</a>
+            <a href="#">Filmes</a>
+            <a href="#">Séries</a>
+            <a href="#">Top 10</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Suporte</h3>
+            <a href="#">Central de Ajuda</a>
+            <a href="#">Conta</a>
+            <a href="#">Contato</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Redes Sociais</h3>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">TikTok</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Cine Galaxy • Todos os direitos reservados.</p>
+    </div>
+   
+</div>
+
+</footer>
+
+</body>
+</html>
+
+

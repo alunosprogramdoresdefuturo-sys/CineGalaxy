@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Home - Cine Galaxy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="home-page">
+
+    <header class="header">
+
+      <div class="logo home-logo">
+        <img src="logo.png">
+      
+      </div>
+
+      <nav class="menu">
+        <a href="#">Início</a>
+        <a href="#">Filmes</a>
+        <a href="#">Séries</a>
+        <a href="#">Categorias</a>
+      </nav>
+
+      <div class="header-icons">
+        👤 🔍
+      </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <h2>GALÁXIA SOMBRIA</h2>
+
+        <p>
+          A batalha pelo futuro da humanidade
+        </p>
+
+        <div class="hero-buttons">
+
+          <button class="watch-btn">
+            ▶ Assista
+          </button>
+
+          <button class="list-btn">
+            ＋ Minha lista
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- EM ALTA -->
+
+   <section class="movies-section">
+     <div class="section-title"> 
+    <h3>Em Alta</h3> 
+     <div class="section-right">
+      <a href="#">Ver Mais</a>
+     <div class="arrows">
+             <button id="leftBtn">
+              ❮</button> <button id="rightBtn">❯
+
+              </button> </div> </div> </div> 
+              <div class="movies-row">
+                 <div class="movie-card">
+                   <img src="https://i.pinimg.com/736x/8c/06/26/8c0626ed91708721f196015e96fec789.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/2d/72/c1/2d72c1f9a533b9d5c28dd222b03dc7da.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/44/a8/6c/44a86c3293847b6faaf99faf7efc771d.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/27/37/b8/2737b8346da2c1238c1f7cfaa4bfc14d.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/7e/99/12/7e991249692d21b30158dbf14686599f.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/86/07/0d/86070d80f717cad2c3a9e3df843dbcae.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/1a/0c/35/1a0c35a6f1e2a6b81012cac0d82ebd4e.jpg"> </div> <div class="movie-card"> <img src="https://image.tmdb.org/t/p/w300/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/92/da/91/92da9183b221bbe944cbe78ee3936318.jpg"> </div> </div> </section>
+
+<section class="movies-section"> <div class="section-title"> <h3>Lançamentos</h3> <div class="section-right"> <a href="#">Ver Mais</a> <div class="arrows"> <button>❮</button> <button>❯</button> </div> </div> </div> <div class="movies-row"> <div class="movie-card"> <img src="https://i.pinimg.com/736x/95/29/72/952972887abda921e4c7c7d66b2232a5.jpg"> </div> <div class="movie-card"> <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/1200x/f5/d9/bb/f5d9bb0f98a2b158c5a37467aaaa22d2.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/ab/09/1f/ab091f47ace946472d9c56764decf810.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/c2/44/d0/c244d0e312f7045f75751ca3461ec847.jpg"> </div> <div class="movie-card"> <img src="https://image.tmdb.org/t/p/w300/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/1200x/cd/c0/03/cdc003f9f256c76ba8b56b01bfaaf298.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/736x/41/b0/f3/41b0f339ca1aebb561e472defcaf06db.jpg"> </div> <div class="movie-card"> <img src="https://i.pinimg.com/control1/736x/83/19/84/831984b56d70edddc2ffb753467a69f7.jpg"> </div> </div> </section> </section>
+ <script>
+  // EM ALTA
+  const rowAlta = document.querySelectorAll(".movies-row")[0];
+  const leftBtnAlta = document.querySelector("#leftBtn");
+  const rightBtnAlta = document.querySelector("#rightBtn");
+
+  rightBtnAlta.addEventListener("click", () => {
+    rowAlta.scrollBy({
+      left: 300,
+      behavior: "smooth"
+    });
+  });
+
+  leftBtnAlta.addEventListener("click", () => {
+    rowAlta.scrollBy({
+      left: -300,
+      behavior: "smooth"
+    });
+  });
+
+  // LANÇAMENTOS
+  const rowLanc = document.querySelectorAll(".movies-row")[1];
+  const btnsLanc = document.querySelectorAll(".movies-section .arrows");
+
+  const leftLanc = btnsLanc[1].children[0];
+  const rightLanc = btnsLanc[1].children[1];
+
+  rightLanc.addEventListener("click", () => {
+    rowLanc.scrollBy({
+      left: 300,
+      behavior: "smooth"
+    });
+  });
+
+  leftLanc.addEventListener("click", () => {
+    rowLanc.scrollBy({
+      left: -300,
+      behavior: "smooth"
+    });
+  });
+</script>
+<div id="trailerModal" class="trailer-modal">
+  <div class="trailer-content">
+    <span class="close-btn">&times;</span>
+
+    <iframe
+      id="trailerFrame"
+      width="100%"
+      height="500"
+      src=""
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+</body>
+</html>
